@@ -32,40 +32,40 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by Czech National Bank — 30 rates. Updated 2026-11-27.</summary>
+<summary>Table as text: published 2026-11-30 by Czech National Bank — 30 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | CZK | reference | 14.868 |
-| BRL | CZK | reference | 4.056 |
-| CAD | CZK | reference | 15.656 |
+| AUD | CZK | reference | 14.807 |
+| BRL | CZK | reference | 4.029 |
+| CAD | CZK | reference | 15.693 |
 | CHF | CZK | reference | 26.673 |
-| CNY | CZK | reference | 3.353 |
-| DKK | CZK | reference | 3.269 |
-| EUR | CZK | reference | 24.435 |
-| GBP | CZK | reference | 29.261 |
-| HKD | CZK | reference | 2.85 |
-| HUF | CZK | reference | 0.06608 |
-| IDR | CZK | reference | 0.00122 |
-| ILS | CZK | reference | 6.737 |
-| INR | CZK | reference | 0.23993 |
-| ISK | CZK | reference | 0.1781 |
-| JPY | CZK | reference | 0.13983 |
-| KRW | CZK | reference | 0.01671 |
-| MXN | CZK | reference | 1.143 |
-| MYR | CZK | reference | 5.412 |
-| NOK | CZK | reference | 2.288 |
-| NZD | CZK | reference | 12.221 |
-| PHP | CZK | reference | 0.35011 |
-| PLN | CZK | reference | 5.468 |
-| RON | CZK | reference | 4.573 |
-| SEK | CZK | reference | 2.18 |
-| SGD | CZK | reference | 17.297 |
-| THB | CZK | reference | 0.6573 |
-| TRY | CZK | reference | 0.43935 |
-| USD | CZK | reference | 22.312 |
-| XDR | CZK | reference | 29.937 |
-| ZAR | CZK | reference | 1.286 |
+| CNY | CZK | reference | 3.368 |
+| DKK | CZK | reference | 3.266 |
+| EUR | CZK | reference | 24.41 |
+| GBP | CZK | reference | 29.229 |
+| HKD | CZK | reference | 2.86 |
+| HUF | CZK | reference | 0.06598 |
+| IDR | CZK | reference | 0.001218 |
+| ILS | CZK | reference | 6.762 |
+| INR | CZK | reference | 0.24271 |
+| ISK | CZK | reference | 0.17792 |
+| JPY | CZK | reference | 0.14035 |
+| KRW | CZK | reference | 0.01684 |
+| MXN | CZK | reference | 1.136 |
+| MYR | CZK | reference | 5.431 |
+| NOK | CZK | reference | 2.278 |
+| NZD | CZK | reference | 12.16 |
+| PHP | CZK | reference | 0.35143 |
+| PLN | CZK | reference | 5.454 |
+| RON | CZK | reference | 4.567 |
+| SEK | CZK | reference | 2.173 |
+| SGD | CZK | reference | 17.346 |
+| THB | CZK | reference | 0.66081 |
+| TRY | CZK | reference | 0.44091 |
+| USD | CZK | reference | 22.404 |
+| XDR | CZK | reference | 30.06 |
+| ZAR | CZK | reference | 1.283 |
 
 </details>
 
